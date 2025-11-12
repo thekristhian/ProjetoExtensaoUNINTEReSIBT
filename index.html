@@ -1,15 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIBT</title>
 
+    <!-- Tailwind via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body>
-    <body>
-  
-</body>
-</body>
+
+    <style>
+      /* Especificando pro tailwind qual é a imagem do plano de fundo da hero e suas qualidades */
+      .hero-bg {
+        background-image: url('assets/imagem\ sibt.jpeg');
+        background-size: cover;
+        background-position: center;
+      }
+
+      /* Animação pros elementos no load da página */
+      [data-animate] {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 560ms cubic-bezier(.2,.8,.2,1), transform 560ms cubic-bezier(.2,.8,.2,1);
+        will-change: opacity, transform;
+      }
+
+      [data-animate].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Usuários com opção de redução de animações */
+      @media (prefers-reduced-motion: reduce) {
+        [data-animate] {
+          transition: none !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="antialiased text-gray-100"> <!--  antialiased é uma classe pra melhorar a renderização (suavidade) do texto -->
+    <!-- Opção de acessibilidade para o usuário pular a navbar -->
+    <a class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-white text-black px-3 py-2 rounded" href="#main">
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="absolute top-0 left-0 right-0 z-30">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between" data-animate>
+        <div class="flex items-center gap-3">
+          <div class="w-20 h-20 bg-blue-500 rounded flex items-center justify-center" aria-hidden="true">
+            <img src="assets/logo branca.png" alt="logo da Igreja">
+          </div>
+          <a href="#" class="font-semibold text-white text-2xl">Segunda Igreja<br class="hidden sm:inline"/><span class="font-normal text-white text-2xl"> Batista do Tabuleiro</span></a>
+        </div>
+
+  <nav class="hidden md:flex items-center gap-6 text-white/90" aria-label="Primary" data-animate>
+          <a href="pages/sobrenos.html" class="hover:text-blue-500">Sobre Nós</a>
+          <a href="pages/mensagens.html" class="hover:text-blue-500">Mensagens</a>
+          <a href="pages/ensino.html" class="hover:text-blue-500">Ensino</a>
+          <a href="pages/oferte.html" class="hover:text-blue-500">Recursos</a>
+          <button aria-label="Search" class="ml-4 text-white/80 hover:text-blue-500">
+            <!-- icone de pesquisa -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </nav>
+
+        <!-- Mobile -->
+        <div class="md:hidden" data-animate>
+          <button aria-label="Open menu" class="p-2 bg-white/10 rounded text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero-bg relative h-screen flex items-center">
+        <!-- Overlay pro bg da hero -->
+        <div class="absolute inset-0 bg-black/55"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center w-full">
+          <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white drop-shadow-lg" data-animate>
+            UM REFERENCIAL DO AMOR DE DEUS
+          </h1>
+
+          <div class="mt-8 flex flex-col items-center gap-4" data-animate>
+            <a href="#juntese" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-semibold px-6 py-3 rounded shadow-md focus:outline-none focus:ring-4 focus:ring-lime-300" role="button" data-animate>
+              JUNTE-SE A NÓS
+            </a>
+
+            <p class="mt-2 text-white uppercase font-extrabold tracking-wide" data-animate>DOMINGO</p>
+            <p class="mt-2 text-white uppercase tracking-wide" data-animate>9h | 18h</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção com os cards de mídias sociais -->
+      <section class="bg-gray-100 py-12 px-6">
+        <h1 class="text-sm sm:text-base md:text-lg lg:text-xl font-extrabold tracking-tight text-black mb-5" data-animate>Somos uma igreja bíblica, cristocêntrica, acolhedora e discipuladora</h1>
+        <div class="max-w-10xl mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <!-- Colunas internas do card do Youtube -->
+            <div class="lg:col-span-2 bg-white rounded-lg overflow-hidden" data-animate>
+              <img src="assets/Pr Talles pregando.jpg" alt="Imagem do Pr Talles Arthur pregando" class="w-full h-96 object-cover">
+              
+              <div class="p-8 flex items-center gap-6">
+                <div class="flex-shrink-0 w-24 h-24 bg-blue-500 rounded-full flex items-center justify-center overflow-hidden shadow-md">
+                  <img src="assets/logo branca.png" alt="Logo da Igreja" class="w-full h-full object-contain">
+                </div>
+
+                <div class="flex-1">
+                  <h3 class="font-bold text-gray-900 text-xl leading-tight">Acompanhe nossas séries de mensagens</h3>
+                  <a href="https://youtube.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline text-sm mt-2 inline-block">youtube.com/sibtabuleiro</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coluna com os cards das outras redes -->
+            <div class="lg:col-span-2 grid grid-cols-1 gap-6">
+              <!-- Instagram -->
+              <div class="relative rounded-lg overflow-hidden h-60" data-animate>
+                <img src="assets/Insta sib.png" alt="captura de tela do instagram da igreja" class="w-full h-full object-cover">
+                <div class="absolute top-3 left-3 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md">
+                  <img src="assets/instagram.png" alt="Instagram" class="w-8 h-8 object-contain">
+                </div>
+
+                <div class="absolute inset-0 bg-black/15 flex flex-col justify-end p-4">
+                  <h4 class="font-bold text-white text-2xl">Instagram</h4>
+                </div>
+              </div>
+
+              <!-- Facebook -->
+              <div class="relative rounded-lg overflow-hidden h-60" data-animate>
+                <img src="assets/facebook sib.png" alt="captura de tela do facebook da igreja" class="w-full h-full object-cover bg-teal-200">
+                
+                <div class="absolute top-3 left-3 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md">
+                  <img src="assets/Facebook_Logo_Primary.png" alt="Facebook" class="w-8 h-8 object-contain">
+                </div>
+                
+                <div class="absolute inset-0 bg-black/15 flex flex-col justify-end p-4">
+                  <h4 class="font-bold text-white text-2xl">Facebook</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+
+    <script>
+      // Construção de um fade-up quando a página carrega
+      (function () {
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const items = Array.from(document.querySelectorAll('[data-animate]'));
+
+        if (!items.length) return;
+
+        if (prefersReduced) {
+          // Se o usuário tiver alguma restrição para melhor desempenho do navegador, é respeitada a opção e não há animação
+          items.forEach((el) => el.classList.add('is-visible'));
+          return;
+        }
+        items.forEach((el, i) => {
+          const delay = i * 120 + 80; // ms
+          setTimeout(() => el.classList.add('is-visible'), delay);
+        });
+      })();
+    </script>
+  </body>
 </html>
