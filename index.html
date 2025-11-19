@@ -10,12 +10,12 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --font-heading: 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
-      --font-body: 'Lora', ui-serif, Georgia, 'Times New Roman', serif;
+      --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
 
     body {
@@ -74,34 +74,56 @@
       </div>
 
       <nav class="hidden items-center gap-8 text-white md:flex lg:gap-12" aria-label="Navegação principal" data-animate>
-        <a href="#sec-mvv" class="text-xs font-extrabold uppercase tracking-wider hover:text-white/90 lg:text-sm">
-          Sobre Nós
+        <a href="#sec-mvv" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+          SOBRE NÓS
         </a>
-        <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" class="text-xs font-extrabold uppercase tracking-wider hover:text-white/90 lg:text-sm">
-          Mensagens
+        <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+          MENSAGENS
         </a>
-        <a href="pages/ensino.html" class="flex items-center gap-1 text-xs font-extrabold uppercase tracking-wider hover:text-white/90 lg:text-sm">
-          <span>Ensino</span>
+        <a href="pages/ensino.html" class="flex items-center gap-1 text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+          ENSINO
         </a>
-        <a href="pages/recursos.html" class="text-xs font-extrabold uppercase tracking-wider hover:text-white/90 lg:text-sm">
-          Recursos
+        <a href="pages/recursos.html" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+          RECURSOS
         </a>
       </nav>
 
       <div class="hidden md:block" data-animate>
-        <a href="pages/oferte.html" class="inline-flex items-center rounded-full border border-white px-6 py-2 text-xs font-extrabold uppercase tracking-wider text-white hover:bg-white/10 lg:text-sm">
-          Contribua
+        <a href="pages/oferte.html" class="inline-flex items-center rounded-full border border-white px-6 py-2 text-xs font-extrabold tracking-wider text-white hover:bg-white/10 lg:text-sm">
+          CONTRIBUA
         </a>
       </div>
 
       <div class="md:hidden" data-animate>
-        <button type="button" aria-label="Abrir menu de navegação" class="rounded-full bg-white/10 p-2 text-white">
+        <button type="button" aria-label="Abrir menu de navegação" class="rounded-full bg-white/10 p-2 text-white" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
       </div>
     </div>
+    <!-- Mobile menu panel -->
+    <nav id="mobile-menu" class="md:hidden hidden border-t border-white/20 bg-black/70 backdrop-blur-md" aria-label="Navegação principal (mobile)">
+      <div class="mx-auto max-w-7xl px-6 py-4">
+        <ul class="flex flex-col gap-2 text-center">
+          <li>
+            <a href="#sec-mvv" class="block rounded px-2 py-2 text-base font-extrabold uppercase tracking-wider text-white/90 transition-colors hover:bg-white/10 hover:text-white">Sobre Nós</a>
+          </li>
+          <li>
+            <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" target="_blank" rel="noopener noreferrer" class="block rounded px-2 py-2 text-base font-extrabold uppercase tracking-wider text-white/90 transition-colors hover:bg-white/10 hover:text-white">Mensagens</a>
+          </li>
+          <li>
+            <a href="pages/ensino.html" class="block rounded px-2 py-2 text-base font-extrabold uppercase tracking-wider text-white/90 transition-colors hover:bg-white/10 hover:text-white">Ensino</a>
+          </li>
+          <li>
+            <a href="pages/recursos.html" class="block rounded px-2 py-2 text-base font-extrabold uppercase tracking-wider text-white/90 transition-colors hover:bg-white/10 hover:text-white">Recursos</a>
+          </li>
+          <li class="mt-2">
+            <a href="pages/oferte.html" class="block rounded border border-white/30 px-3 py-2 text-center text-base font-extrabold uppercase tracking-wider text-white transition-colors hover:bg-white/10">Contribua</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
   <main id="main">
@@ -110,16 +132,16 @@
 
       <div class="relative z-10 mx-auto w-full max-w-5xl px-6 text-center">
         <h1 id="hero-title" class="text-2xl font-extrabold tracking-tight text-white drop-shadow-lg sm:text-3xl md:text-4xl lg:text-5xl" data-animate>
-          Um Referencial do Amor de Deus
+          UM REFERENCIAL DO AMOR DE DEUS
         </h1>
 
         <div class="mt-8 flex flex-col items-center gap-4" data-animate>
-          <a href="/pages/atividades.html" class="inline-block rounded bg-blue-500 px-6 py-3 font-semibold text-white shadow-md hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-lime-300">
-            Junte-se a Nós
+          <a href="/pages/atividades.html" class="inline-block rounded bg-blue-500 px-6 py-3 font-extrabold text-white shadow-md hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-lime-300">
+            JUNTE-SE A NÓS
           </a>
 
           <p class="mt-2 font-extrabold uppercase tracking-wide text-white" data-animate>
-            Domingo
+            DOMINGO
           </p>
           <p class="mt-2 uppercase tracking-wide text-white" data-animate>
             9h | 18h
@@ -129,14 +151,14 @@
     </section>
 
     <section class="bg-gray-100 px-6 py-12" aria-labelledby="social-title">
-      <h2 id="social-title" class="mb-5 text-sm font-extrabold tracking-tight text-black sm:text-base md:text-lg lg:text-xl" data-animate>
+      <h2 id="social-title" class="mb-5 text-center text-sm font-extrabold tracking-tight text-black sm:text-base md:text-left md:text-lg lg:text-xl" data-animate>
         Somos uma igreja bíblica, cristocêntrica, acolhedora e discipuladora
       </h2>
 
       <div class="max-w-10xl">
         <div class="grid grid-cols-1 gap-4 lg:grid-cols-7">
           <article class="mr-10 overflow-hidden rounded-lg bg-gray-200 lg:col-span-4" data-animate>
-            <img src="assets/fotos/pastor_pregando.jpg" alt="Pr. Talles Arthur pregando na igreja" class="h-96 w-full object-cover">
+            <img src="assets/fotos/pastor_pregando.jpg" alt="Pr. Talles Arthur pregando na igreja" class="h-96 w-full object-cover" loading="lazy">
 
             <div class="flex items-center gap-6 p-8">
               <div class="flex h-24 w-24 flex-shrink-0 items-center justify-center overflow-hidden rounded-full bg-blue-500 shadow-md">
@@ -156,11 +178,11 @@
 
           <div class="grid grid-cols-2 gap-4 lg:col-span-3">
             <article class="relative h-60 overflow-hidden rounded-lg bg-white" data-animate>
-              <img src="assets/fotos/fotocard_instagram.jpg" alt="foto com homem de costas louvando no culto" class="absolute inset-0 h-full w-full object-cover">
+              <img src="assets/fotos/fotocard_instagram.jpg" alt="foto com homem de costas louvando no culto" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/instagram_logo.png" alt="Logo do Instagram" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/instagram_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer">
@@ -171,11 +193,11 @@
             </article>
 
             <article class="relative h-60 overflow-hidden rounded-lg bg-white" data-animate>
-              <img src="assets/fotos/fotocard_facebook.jpg" alt="Foto de irmãs da Igreja rindo em uma roda de conversas" class="absolute inset-0 h-full w-full object-cover">
+              <img src="assets/fotos/fotocard_facebook.jpg" alt="Foto de irmãs da Igreja rindo em uma roda de conversas" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/facebook_logo.png" alt="Logo do Facebook" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/facebook_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://www.facebook.com/sibtabuleiro" target="_blank" rel="noopener noreferrer">
@@ -186,11 +208,11 @@
             </article>
 
             <article class="relative h-60 overflow-hidden rounded-lg bg-white" data-animate>
-              <img src="assets/fotos/fotocard_spotify.jpg" alt="Foto do pastor Talles pregando na Igreja" class="absolute inset-0 h-full w-full object-cover">
+              <img src="assets/fotos/fotocard_spotify.jpg" alt="Foto do pastor Talles pregando na Igreja" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/spotify_logo.png" alt="Logo do Spotify" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/spotify_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer">
@@ -201,11 +223,11 @@
             </article>
 
             <article class="relative h-60 overflow-hidden rounded-lg bg-white" data-animate>
-              <img src="assets/fotos/fotocard_localizacao.png" alt="Localização da igreja no mapa do Google Maps" class="absolute inset-0 h-full w-full object-cover">
+              <img src="assets/fotos/fotocard_localizacao.png" alt="Localização da igreja no mapa do Google Maps" class="absolute inset-0 h-full w-full object-cover" loading="lazy">
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/maps_logo.png" alt="Logo do Maps" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/maps_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://maps.app.goo.gl/6tYv27BuyHDrLSrYA" target="_blank" rel="noopener noreferrer">
@@ -269,13 +291,13 @@
 
     <section class="bg-white px-6 py-16" aria-labelledby="about-title">
       <div class="mx-auto max-w-8xl">
-        <h2 id="about-title" class="mb-8 text-2xl font-extrabold text-black md:text-3xl" data-animate>
+        <h2 id="about-title" class="mb-8 text-center text-2xl font-extrabold text-black md:text-left md:text-3xl" data-animate>
           Conheça a Segunda Igreja Batista do Tabuleiro
         </h2>
 
         <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
           <div class="overflow-hidden rounded-xl shadow-lg" data-animate>
-            <img src="assets/fotos/membros_sentados.jpg" alt="Membros da Segunda Igreja Batista do Tabuleiro reunidos no culto" class="w-full object-cover">
+            <img src="assets/fotos/membros_sentados.jpg" alt="Membros da Segunda Igreja Batista do Tabuleiro reunidos no culto" class="w-full object-cover" loading="lazy">
           </div>
 
           <div class="mt-20 space-y-4 text-gray-800" data-animate>
@@ -357,41 +379,6 @@
     </div>
   </footer>
 
-  <script>
-    (function initAnimations() {
-      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const animatedElements = document.querySelectorAll('[data-animate]');
-
-      if (!animatedElements.length) return;
-
-      if (prefersReduced) {
-        animatedElements.forEach((element) => element.classList.add('is-visible'));
-        return;
-      }
-
-      animatedElements.forEach((element, index) => {
-        const delay = index * 120 + 80;
-        setTimeout(() => element.classList.add('is-visible'), delay);
-      });
-    })();
-
-    (function initSmoothScroll() {
-      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (prefersReduced) return;
-
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener('click', function (event) {
-          const targetId = this.getAttribute('href');
-          if (!targetId || targetId === '#') return;
-
-          const targetElement = document.querySelector(targetId);
-          if (!targetElement) return;
-
-          event.preventDefault();
-          targetElement.scrollIntoView({ behavior: 'smooth' });
-        });
-      });
-    })();
-  </script>
+  <script defer src="assets/js/main.js"></script>
 </body>
 </html>
