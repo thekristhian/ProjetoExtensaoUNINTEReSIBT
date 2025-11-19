@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Segunda Igreja Batista do Tabuleiro - Uma igreja bíblica, cristocêntrica, acolhedora e discipuladora em Maceió-AL">
   <title>SIBT - Segunda Igreja Batista do Tabuleiro</title>
 
@@ -33,15 +33,15 @@
 
     .hero-bg {
       background-image: url('assets/fotos/igreja_hero.jpeg');
-      background-size: cover;
       background-position: center;
+      background-size: cover;
     }
 
     [data-animate] {
       opacity: 0;
       transform: translateY(18px);
       transition: opacity 560ms cubic-bezier(0.2, 0.8, 0.2, 1),
-                  transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1);
+        transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1);
       will-change: opacity, transform;
     }
 
@@ -65,27 +65,37 @@
     Pular para o conteúdo principal
   </a>
 
-  <header class="absolute top-0 right-0 left-0 z-30">
+  <header class="absolute inset-x-0 top-0 z-30" role="banner">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6" data-animate>
-      <div class="flex items-center">
-        <div class="flex h-14 w-14 items-center justify-center rounded-full bg-blue-500" aria-hidden="true">
+      <a href="/" class="flex items-center" aria-label="Página inicial da Segunda Igreja Batista do Tabuleiro">
+        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-blue-500" aria-hidden="true">
           <img src="assets/logos/igreja/logo_branca.png" alt="Logo da Segunda Igreja Batista do Tabuleiro" class="h-12 w-12 object-contain">
-        </div>
-      </div>
+        </span>
+      </a>
 
-      <nav class="hidden items-center gap-8 text-white md:flex lg:gap-12" aria-label="Navegação principal" data-animate>
-        <a href="#sec-mvv" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
-          SOBRE NÓS
-        </a>
-        <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
-          MENSAGENS
-        </a>
-        <a href="pages/ensino.html" class="flex items-center gap-1 text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
-          ENSINO
-        </a>
-        <a href="pages/recursos.html" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
-          RECURSOS
-        </a>
+      <nav class="hidden md:flex" aria-label="Navegação principal" data-animate>
+        <ul class="flex items-center gap-8 text-white lg:gap-12">
+          <li>
+            <a href="#sec-mvv" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+              SOBRE NÓS
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+              MENSAGENS
+            </a>
+          </li>
+          <li>
+            <a href="pages/ensino.html" class="flex items-center gap-1 text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+              ENSINO
+            </a>
+          </li>
+          <li>
+            <a href="pages/recursos.html" class="text-xs font-extrabold tracking-wider hover:text-white/90 lg:text-sm">
+              RECURSOS
+            </a>
+          </li>
+        </ul>
       </nav>
 
       <div class="hidden md:block" data-animate>
@@ -95,15 +105,15 @@
       </div>
 
       <div class="md:hidden" data-animate>
-        <button type="button" aria-label="Abrir menu de navegação" class="rounded-full bg-white/10 p-2 text-white" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle>
+        <button type="button" class="rounded-full bg-white/10 p-2 text-white" aria-controls="mobile-menu" aria-expanded="false" aria-haspopup="true" aria-label="Abrir menu de navegação" data-menu-toggle>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" />
           </svg>
         </button>
       </div>
     </div>
-    <!-- Mobile menu panel -->
-    <nav id="mobile-menu" class="md:hidden hidden border-t border-white/20 bg-black/70 backdrop-blur-md" aria-label="Navegação principal (mobile)">
+
+    <nav id="mobile-menu" class="hidden border-t border-white/20 bg-black/70 backdrop-blur-md md:hidden" aria-label="Navegação principal (mobile)">
       <div class="mx-auto max-w-7xl px-6 py-4">
         <ul class="flex flex-col gap-2 text-center">
           <li>
@@ -182,7 +192,7 @@
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/instagram_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/instagram_logo.png" alt="Logo do Instagram" class="h-8 w-8 object-contain">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer">
@@ -197,7 +207,7 @@
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/facebook_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/facebook_logo.png" alt="Logo do Facebook" class="h-8 w-8 object-contain">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://www.facebook.com/sibtabuleiro" target="_blank" rel="noopener noreferrer">
@@ -212,7 +222,7 @@
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/spotify_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/spotify_logo.png" alt="Logo do Spotify" class="h-8 w-8 object-contain">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer">
@@ -227,7 +237,7 @@
               <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
               <div class="relative z-10 flex h-full flex-col p-4">
                 <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-md">
-                  <img src="assets/logos/redes_sociais/maps_logo.png" alt="" class="h-8 w-8 object-contain" aria-hidden="true">
+                  <img src="assets/logos/redes_sociais/maps_logo.png" alt="Logo do Google Maps" class="h-8 w-8 object-contain">
                 </div>
                 <h4 class="mt-auto text-xl font-bold text-white">
                   <a href="https://maps.app.goo.gl/6tYv27BuyHDrLSrYA" target="_blank" rel="noopener noreferrer">
@@ -330,22 +340,22 @@
           <nav aria-label="Redes sociais" class="mt-2 flex gap-3">
             <a href="https://www.facebook.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center rounded-full bg-black transition-colors hover:bg-gray-800" aria-label="Facebook da SIBT">
               <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
               </svg>
             </a>
             <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center rounded-full bg-black transition-colors hover:bg-gray-800" aria-label="Instagram da SIBT">
               <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
               </svg>
             </a>
             <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center rounded-full bg-black transition-colors hover:bg-gray-800" aria-label="Spotify da SIBT">
               <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
               </svg>
             </a>
             <a href="https://youtube.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-10 w-10 items-center justify-center rounded-full bg-black transition-colors hover:bg-gray-800" aria-label="YouTube da SIBT">
               <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
               </svg>
             </a>
           </nav>
