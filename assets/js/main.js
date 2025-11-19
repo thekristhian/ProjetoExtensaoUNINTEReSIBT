@@ -37,6 +37,7 @@
   const onReady = () => {
     initAnimations();
     initSmoothScroll();
+    initMobileMenu();
   };
 
   if (document.readyState === 'loading') {
@@ -45,3 +46,50 @@
     onReady();
   }
 })();
+
+// Mobile menu: accessible toggle for small screens (index header)
+function initMobileMenu() {
+  const toggleBtn = document.querySelector('[data-menu-toggle]');
+  const panel = document.getElementById('mobile-menu');
+  if (!toggleBtn || !panel) return;
+
+  const links = Array.from(panel.querySelectorAll('a'));
+
+  const onKeydown = (e) => {
+    if (e.key === 'Escape') {
+      closeMenu();
+      toggleBtn.focus();
+    }
+  };
+
+  const openMenu = () => {
+    panel.classList.remove('hidden');
+    toggleBtn.setAttribute('aria-expanded', 'true');
+    document.addEventListener('keydown', onKeydown);
+  };
+
+  const closeMenu = () => {
+    panel.classList.add('hidden');
+    toggleBtn.setAttribute('aria-expanded', 'false');
+    document.removeEventListener('keydown', onKeydown);
+  };
+
+  toggleBtn.addEventListener('click', () => {
+    const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+    if (expanded) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
+  });
+
+  // Close on link click
+  links.forEach((a) => a.addEventListener('click', closeMenu));
+
+  // Close when switching to desktop layout
+  window.addEventListener('resize', () => {
+    if (window.matchMedia('(min-width: 768px)').matches) {
+      closeMenu();
+    }
+  });
+}
