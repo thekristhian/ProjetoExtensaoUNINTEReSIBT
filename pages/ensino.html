@@ -20,17 +20,13 @@
 
     <style>
       :root {
-        --font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
           sans-serif;
-        --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-          sans-serif;
-        --white: #ffffff;
+        --white: #fff;
         --blue-50: #eff6ff;
         --blue-900: #0b3556;
-        --blue-800: #114068;
         --blue-700: #16527f;
         --blue-500: #1d70c7;
-        --muted: #475569;
         --color-text: #0f172a;
         --color-text-muted: #475569;
         --color-border: rgba(15, 23, 42, 0.12);
@@ -39,9 +35,9 @@
       }
 
       body {
-        font-family: var(--font-body);
+        font-family: var(--font-inter);
         color: var(--color-text);
-        background: linear-gradient(180deg, #f8fafc 0%, #ffffff 65%);
+        background: linear-gradient(180deg, #f8fafc 0%, #fff 65%);
         min-height: 100vh;
       }
 
@@ -51,7 +47,7 @@
       h4,
       h5,
       h6 {
-        font-family: var(--font-heading);
+        font-family: var(--font-inter);
       }
 
       img {
@@ -184,6 +180,7 @@
   </head>
 
   <body class="antialiased">
+    <!-- Opção para pessoas usando algum meio de acessibilidade -->
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 rounded bg-white px-3 py-2 text-black focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -191,6 +188,7 @@
       Pular para o conteúdo principal
     </a>
 
+    <!-- Menu de navegação principal e menu de navegação mobile -->
     <header
       class="site-header border-b border-white/20 shadow-sm backdrop-blur-md"
     >
@@ -429,6 +427,7 @@
     </header>
 
     <main id="main">
+      <!-- Seção principal com informações acerca da fé e crenças da igreja, junto a documentos de fé -->
       <section class="px-6 py-20" aria-labelledby="beliefs-heading">
         <div class="mx-auto max-w-7xl">
           <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
@@ -436,15 +435,11 @@
               <h1
                 id="beliefs-heading"
                 class="mb-8 text-center text-4xl font-bold leading-tight text-primary md:text-left md:text-5xl"
-                data-animate
               >
                 O que cremos?
               </h1>
 
-              <div
-                class="mb-8 space-y-6 text-base leading-relaxed text-muted"
-                data-animate
-              >
+              <div class="mb-8 space-y-6 text-base leading-relaxed text-muted">
                 <p>
                   Somos uma igreja Batista que se alicerça no ensino da Bíblia,
                   tem o evangelho como principal mensagem e valoriza as
@@ -466,7 +461,6 @@
             >
               <details
                 class="accordion-card group w-full max-w-md overflow-hidden transition-all hover:shadow-md"
-                data-animate
               >
                 <summary
                   class="flex cursor-pointer items-center justify-between px-6 py-5 font-semibold text-[color:var(--color-text)] transition-colors hover:bg-[color:var(--color-surface)]"
@@ -488,7 +482,7 @@
                   </svg>
                 </summary>
                 <div
-                  class="accordion-content border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
+                  class="border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
                 >
                   <ul class="space-y-3 text-base text-muted">
                     <li>
@@ -566,7 +560,6 @@
 
               <details
                 class="accordion-card group w-full max-w-md overflow-hidden transition-all hover:shadow-md"
-                data-animate
               >
                 <summary
                   class="flex cursor-pointer items-center justify-between px-6 py-5 font-semibold text-[color:var(--color-text)] transition-colors hover:bg-[color:var(--color-surface)]"
@@ -588,7 +581,7 @@
                   </svg>
                 </summary>
                 <div
-                  class="accordion-content border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
+                  class="border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
                 >
                   <ul class="space-y-3 text-base text-muted">
                     <li>
@@ -643,7 +636,6 @@
 
               <details
                 class="accordion-card group w-full max-w-md overflow-hidden transition-all hover:shadow-md"
-                data-animate
               >
                 <summary
                   class="flex cursor-pointer items-center justify-between px-6 py-5 font-semibold text-[color:var(--color-text)] transition-colors hover:bg-[color:var(--color-surface)]"
@@ -665,7 +657,7 @@
                   </svg>
                 </summary>
                 <div
-                  class="accordion-content border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
+                  class="border-t border-[color:var(--color-border)] bg-[color:var(--color-surface)] px-6 py-5"
                 >
                   <ul class="space-y-3 text-base text-muted">
                     <li>
@@ -812,7 +804,6 @@
 
               <div
                 class="mt-6 flex w-full max-w-md items-center justify-center"
-                data-animate
               >
                 <a
                   href="https://www.convencaobatista.com.br/site/pagina.php?MEN_ID=22"
@@ -832,6 +823,7 @@
         </div>
       </section>
 
+      <!-- Seção com informações acerca dos programas de ensino (EBD e PGs) da igreja -->
       <section class="pt-20 pb-0" aria-labelledby="programs-heading">
         <h2 id="programs-heading" class="sr-only">Programas de ensino</h2>
 
@@ -897,13 +889,10 @@
             </div>
 
             <div class="study-panel mx-auto px-6 pt-12 pb-12 text-white">
-              <h3
-                class="mb-10 text-center text-2xl font-bold md:text-3xl"
-                data-animate
-              >
+              <h3 class="mb-10 text-center text-2xl font-bold md:text-3xl">
                 NOSSOS MATERIAIS DE ESTUDO
               </h3>
-              <div class="grid grid-cols-1 gap-8 md:grid-cols-3" data-animate>
+              <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
                 <a
                   href="https://drive.google.com/file/d/1yMCS4uNAdNrAmU53MLnQ3mhq826e7IFY/view?usp=sharing"
                   target="_blank"
@@ -986,13 +975,10 @@
             </div>
 
             <div class="study-panel mx-auto px-6 pt-12 pb-12 text-white">
-              <h3
-                class="mb-10 text-center text-2xl font-bold md:text-3xl"
-                data-animate
-              >
+              <h3 class="mb-10 text-center text-2xl font-bold md:text-3xl">
                 NOSSOS MATERIAIS DE ESTUDO
               </h3>
-              <div class="grid grid-cols-1 gap-8 md:grid-cols-3" data-animate>
+              <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
                 <a
                   href="https://drive.google.com/file/d/1-ximouAmAh-J1W309ik5UTYcmRxAmys0/view?usp=sharing"
                   target="_blank"
@@ -1048,6 +1034,7 @@
       </section>
     </main>
 
+    <!-- Seção de rodapé com endereço, cultos e redes sociais -->
     <footer class="footer-gradient border-t border-slate-200 px-6 py-10">
       <div class="mx-auto max-w-7xl">
         <h2 class="sr-only" id="footer-heading">
