@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Ensino bíblico na Segunda Igreja Batista do Tabuleiro - Escola Bíblica Dominical e Pequenos Grupos em Maceió-AL" />
-    <title>Ensino | Segunda Igreja Batista do Tabuleiro</title>
+    <meta name="description" content="Formas de contribuição e doações para a Segunda Igreja Batista do Tabuleiro em Maceió-AL" />
+    <title>Contribua | Segunda Igreja Batista do Tabuleiro</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -59,75 +59,30 @@
         color: var(--blue-900);
       }
 
-      .accordion-card {
-        border: 1px solid var(--color-border);
-        border-radius: 1.25rem;
-        background-color: var(--color-surface);
+      .text-brand {
+        color: var(--blue-700);
       }
 
-      .accordion-card summary {
-        list-style: none;
-      }
-
-      .accordion-card summary::-webkit-details-marker {
-        display: none;
-      }
-
-      .social-link {
-        background-color: var(--blue-700);
-        color: var(--white);
-      }
-
-      .social-link:hover {
-        background-color: var(--blue-500);
-      }
-
-      .brand-emblem {
-        background: linear-gradient(135deg, var(--blue-700), var(--blue-500));
-      }
-
-      .study-panel {
-        background: linear-gradient(180deg, var(--blue-900), var(--blue-700));
+      .site-header {
+        background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
       }
 
       .footer-gradient {
         background: linear-gradient(180deg, var(--blue-50), var(--white));
       }
 
-      .site-header,
-      .programs-tabs,
-      .programs-panel {
-        background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+      .brand-emblem {
+        background: linear-gradient(135deg, var(--blue-700), var(--blue-500));
       }
 
-      .programs-panel {
-        box-shadow:
-          outset 0 1px 0 rgba(255, 255, 255, 0.15),
-          0 25px 60px rgba(15, 23, 42, 0.35);
-      }
-
-      .tab-button {
-        color: rgba(255, 255, 255, 0.7);
-        text-transform: uppercase;
-        letter-spacing: 0.12em;
-        transition: color 0.2s ease, background 0.3s ease, transform 0.2s ease;
-      }
-
-      .tab-button:hover {
+      .social-link {
+        background-color: var(--blue-700);
         color: var(--white);
+        transition: background-color 0.2s ease;
       }
 
-      .tab-button-active {
-        background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
-        color: var(--white);
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, 0.25),
-          0 12px 30px rgba(15, 23, 42, 0.45);
-      }
-
-      .tab-button:focus-visible {
-        outline: 3px solid var(--color-accent);
-        outline-offset: 2px;
+      .social-link:hover {
+        background-color: var(--blue-500);
       }
 
       @media (prefers-reduced-motion: reduce) {
@@ -232,9 +187,9 @@
           </div>
         </div>
       </nav>
-  </header>
+    </header>
 
-  <main id="main">
+    <main id="main">
     <section class="px-6 py-16" aria-labelledby="give-heading">
       <div class="mx-auto max-w-7xl">
         <header class="mb-12 text-center md:text-left">
@@ -252,38 +207,38 @@
           <div class="grid grid-cols-1 gap-10 sm:grid-cols-2" aria-label="Métodos de contribuição presenciais e digitais">
             <!-- Envelope -->
             <article class="flex flex-col items-center text-center" aria-labelledby="envelope-heading">
-              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <svg class="mb-4 h-20 w-20 text-brand" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <rect x="8" y="16" width="48" height="32" rx="4" />
                 <path d="M8 20l24 18L56 20" />
               </svg>
-              <h3 id="envelope-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você nos abençoar via envelope em nossos cultos</h3>
+              <h3 id="envelope-heading" class="mb-2 text-base font-extrabold text-brand">Você pode nos abençoar via envelope em nossos cultos</h3>
               <p class="text-sm leading-relaxed text-muted">Fique à vontade e contribua.</p>
             </article>
 
             <!-- Transferência Bancária -->
             <article class="flex flex-col items-center text-center" aria-labelledby="transfer-heading">
-              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <svg class="mb-4 h-20 w-20 text-brand" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M16 52h32" />
                 <rect x="20" y="8" width="24" height="28" rx="2" />
                 <path d="M24 12h16M24 18h16M24 24h16M24 30h16" />
               </svg>
-              <h3 id="transfer-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você pode nos abençoar via transferência bancária</h3>
+              <h3 id="transfer-heading" class="mb-2 text-base font-extrabold text-brand">Você pode nos abençoar via transferência bancária</h3>
               <p class="text-sm leading-relaxed text-muted">
-                Segunda Igreja Batista do Tabuleiro<br>
-                CNPJ: 05.672.078/0001-76<br>
+                Segunda Igreja Batista do Tabuleiro<br />
+                CNPJ: 05.672.078/0001-76<br />
                 Itaú | Ag: 7493 Conta : 02082-5
               </p>
             </article>
 
             <!-- PIX -->
             <article class="flex flex-col items-center text-center" aria-labelledby="pix-heading">
-              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <svg class="mb-4 h-20 w-20 text-brand" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <rect x="18" y="8" width="28" height="48" rx="6" />
                 <path d="M26 14h12M26 50h12" />
               </svg>
-              <h3 id="pix-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você pode nos abençoar via PIX</h3>
+              <h3 id="pix-heading" class="mb-2 text-base font-extrabold text-brand">Você pode nos abençoar via PIX</h3>
               <p class="text-sm leading-relaxed text-muted">
-                Segunda Igreja Batista do Tabuleiro<br>
+                Segunda Igreja Batista do Tabuleiro<br />
                 Chave: 05.672.078/0001-76
               </p>
             </article>
@@ -291,9 +246,9 @@
         </div>
       </div>
     </section>
-  </main>
+    </main>
 
-  <footer class="footer-gradient border-t border-slate-200 px-6 py-10">
+    <footer class="footer-gradient border-t border-slate-200 px-6 py-10">
     <div class="mx-auto max-w-7xl">
       <h2 class="sr-only" id="footer-heading">Informações da Segunda Igreja Batista do Tabuleiro</h2>
       <div class="mb-8 grid grid-cols-1 items-center gap-8 md:grid-cols-4">
@@ -329,24 +284,24 @@
         <div class="text-center md:text-left">
           <h3 class="mb-3 font-bold text-primary">Localização</h3>
           <address class="text-sm leading-relaxed not-italic text-muted">
-            R. escritora Maria Luisa de Sá, quadra G, lote 12 – Loteamento Durville, bairro Clima Bom.<br>
+            R. escritora Maria Luisa de Sá, quadra G, lote 12 – Loteamento Durville, bairro Clima Bom.<br />
             Maceió-AL
           </address>
         </div>
 
         <div class="text-center md:text-right">
           <h3 class="mb-3 font-bold text-primary">Quartas</h3>
-          <p class="text-lg font-semibold text-[color:var(--blue-700)]">19:30h</p>
+          <p class="text-lg font-semibold text-brand">19:30h</p>
         </div>
 
         <div class="text-center md:text-right">
           <h3 class="mb-3 font-bold text-primary">Domingos</h3>
-          <p class="text-lg font-semibold text-[color:var(--blue-700)]">09:00h | 18:00h</p>
+          <p class="text-lg font-semibold text-brand">09:00h | 18:00h</p>
         </div>
       </div>
     </div>
-  </footer>
+    </footer>
 
-  <script defer src="../assets/js/contribua.js"></script>
-</body>
+    <script defer src="../assets/js/contribua.js"></script>
+  </body>
 </html>
