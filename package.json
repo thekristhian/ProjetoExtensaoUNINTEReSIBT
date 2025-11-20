@@ -1,0 +1,25 @@
+{
+  "name": "extensao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thekristhian/ProjetoExtensaoUNINTEReSIBT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/thekristhian/ProjetoExtensaoUNINTEReSIBT/issues"
+  },
+  "homepage": "https://github.com/thekristhian/ProjetoExtensaoUNINTEReSIBT#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
