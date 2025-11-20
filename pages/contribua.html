@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ensino bíblico na Segunda Igreja Batista do Tabuleiro - Escola Bíblica Dominical e Pequenos Grupos em Maceió-AL" />
+    <title>Ensino | Segunda Igreja Batista do Tabuleiro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --white: #ffffff;
+        --blue-50: #eff6ff;
+        --blue-900: #0b3556;
+        --blue-800: #114068;
+        --blue-700: #16527f;
+        --blue-500: #1d70c7;
+        --muted: #475569;
+        --color-text: #0f172a;
+        --color-text-muted: #475569;
+        --color-border: rgba(15, 23, 42, 0.12);
+        --color-surface: rgba(255, 255, 255, 0.92);
+        --color-accent: #38bdf8;
+      }
+
+      body {
+        font-family: var(--font-body);
+        color: var(--color-text);
+        background: linear-gradient(180deg, #f8fafc 0%, #ffffff 65%);
+        min-height: 100vh;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: var(--font-heading);
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .text-muted {
+        color: var(--color-text-muted);
+      }
+
+      .text-primary {
+        color: var(--blue-900);
+      }
+
+      .accordion-card {
+        border: 1px solid var(--color-border);
+        border-radius: 1.25rem;
+        background-color: var(--color-surface);
+      }
+
+      .accordion-card summary {
+        list-style: none;
+      }
+
+      .accordion-card summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .social-link {
+        background-color: var(--blue-700);
+        color: var(--white);
+      }
+
+      .social-link:hover {
+        background-color: var(--blue-500);
+      }
+
+      .brand-emblem {
+        background: linear-gradient(135deg, var(--blue-700), var(--blue-500));
+      }
+
+      .study-panel {
+        background: linear-gradient(180deg, var(--blue-900), var(--blue-700));
+      }
+
+      .footer-gradient {
+        background: linear-gradient(180deg, var(--blue-50), var(--white));
+      }
+
+      .site-header,
+      .programs-tabs,
+      .programs-panel {
+        background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+      }
+
+      .programs-panel {
+        box-shadow:
+          outset 0 1px 0 rgba(255, 255, 255, 0.15),
+          0 25px 60px rgba(15, 23, 42, 0.35);
+      }
+
+      .tab-button {
+        color: rgba(255, 255, 255, 0.7);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        transition: color 0.2s ease, background 0.3s ease, transform 0.2s ease;
+      }
+
+      .tab-button:hover {
+        color: var(--white);
+      }
+
+      .tab-button-active {
+        background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+        color: var(--white);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.25),
+          0 12px 30px rgba(15, 23, 42, 0.45);
+      }
+
+      .tab-button:focus-visible {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 2px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 rounded bg-white px-3 py-2 text-black focus:outline-none focus:ring-2 focus:ring-blue-600">
+      Pular para o conteúdo principal
+    </a>
+
+    <header class="site-header border-b border-white/20 shadow-sm backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="../index.html" class="flex items-center gap-3 transition-transform hover:scale-105" aria-label="Voltar para a página inicial">
+          <img src="../assets/logos/igreja/logo_branca.png" alt="Logo da Segunda Igreja Batista do Tabuleiro" class="h-14 w-auto object-contain" />
+        </a>
+
+        <nav class="hidden md:flex" aria-label="Navegação principal">
+          <ul class="flex items-center gap-8 text-white lg:gap-12">
+            <li>
+              <a href="../index.html" class="text-xs font-extrabold uppercase tracking-wider transition-colors hover:text-white/90 lg:text-sm">Início</a>
+            </li>
+            <li>
+              <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold uppercase tracking-wider transition-colors hover:text-white/90 lg:text-sm">Mensagens</a>
+            </li>
+            <li>
+              <a href="ensino.html" class="text-xs font-extrabold uppercase tracking-wider transition-colors hover:text-white/90 lg:text-sm">Ensino</a>
+            </li>
+            <li>
+              <a href="atividades.html" class="text-xs font-extrabold uppercase tracking-wider transition-colors hover:text-white/90 lg:text-sm">Atividades</a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="hidden gap-4 md:flex" aria-label="Redes sociais">
+          <a href="https://youtube.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-colors hover:bg-white/30" aria-label="YouTube da SIBT">
+            <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+            </svg>
+          </a>
+          <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-colors hover:bg-white/30" aria-label="Spotify da SIBT">
+            <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-colors hover:bg-white/30" aria-label="Instagram da SIBT">
+            <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+        </nav>
+
+        <button type="button" class="rounded-lg bg-white/20 p-2 text-white backdrop-blur-sm md:hidden" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="hidden border-t border-white/20 bg-blue-900/90 backdrop-blur-md md:hidden" aria-label="Navegação principal (mobile)">
+        <div class="mx-auto max-w-7xl px-6 py-4">
+          <ul class="flex flex-col gap-2" role="list">
+            <li>
+              <a href="../index.html" class="block rounded px-2 py-2 text-base font-semibold uppercase tracking-wide text-white/90 transition-colors hover:bg-white/10 hover:text-white">Início</a>
+            </li>
+            <li>
+              <a href="https://youtube.com/playlist?list=PLA8wCZL_dnf2vf3PFsgf-lqKc0CGm0alO&si=59_BGXM9UTybjlTZ" target="_blank" rel="noopener noreferrer" class="block rounded px-2 py-2 text-base font-semibold uppercase tracking-wide text-white/90 transition-colors hover:bg-white/10 hover:text-white">Mensagens</a>
+            </li>
+            <li>
+              <a href="ensino.html" class="block rounded px-2 py-2 text-base font-semibold uppercase tracking-wide text-white/90 transition-colors hover:bg-white/10 hover:text-white">Ensino</a>
+            </li>
+            <li>
+              <a href="atividades.html" class="block rounded px-2 py-2 text-base font-semibold uppercase tracking-wide text-white/90 transition-colors hover:bg-white/10 hover:text-white">Atividades</a>
+            </li>
+          </ul>
+
+          <div class="mt-4 flex items-center gap-3" aria-label="Redes sociais">
+            <a href="https://youtube.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 transition-colors hover:bg-white/30" aria-label="YouTube da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+            <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 transition-colors hover:bg-white/30" aria-label="Spotify da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 transition-colors hover:bg-white/30" aria-label="Instagram da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </nav>
+  </header>
+
+  <main id="main">
+    <section class="px-6 py-16" aria-labelledby="give-heading">
+      <div class="mx-auto max-w-7xl">
+        <header class="mb-12 text-center md:text-left">
+          <h1 id="give-heading" class="mb-3 text-4xl font-extrabold leading-tight text-primary md:text-5xl">Contribua</h1>
+          <p class="text-base font-medium text-muted">Deseja nos abençoar?</p>
+        </header>
+
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-2" aria-label="Formas de contribuição">
+          <!-- QR Code -->
+          <div class="flex items-center justify-center overflow-hidden rounded-2xl bg-white p-8 shadow-sm">
+            <img src="../assets/qrcode.png" alt="QR Code para contribuição via PIX" class="h-full w-full max-w-md object-contain" loading="lazy" />
+          </div>
+
+          <!-- Métodos de Contribuição -->
+          <div class="grid grid-cols-1 gap-10 sm:grid-cols-2" aria-label="Métodos de contribuição presenciais e digitais">
+            <!-- Envelope -->
+            <article class="flex flex-col items-center text-center" aria-labelledby="envelope-heading">
+              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="8" y="16" width="48" height="32" rx="4" />
+                <path d="M8 20l24 18L56 20" />
+              </svg>
+              <h3 id="envelope-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você nos abençoar via envelope em nossos cultos</h3>
+              <p class="text-sm leading-relaxed text-muted">Fique à vontade e contribua.</p>
+            </article>
+
+            <!-- Transferência Bancária -->
+            <article class="flex flex-col items-center text-center" aria-labelledby="transfer-heading">
+              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M16 52h32" />
+                <rect x="20" y="8" width="24" height="28" rx="2" />
+                <path d="M24 12h16M24 18h16M24 24h16M24 30h16" />
+              </svg>
+              <h3 id="transfer-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você pode nos abençoar via transferência bancária</h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Segunda Igreja Batista do Tabuleiro<br>
+                CNPJ: 05.672.078/0001-76<br>
+                Itaú | Ag: 7493 Conta : 02082-5
+              </p>
+            </article>
+
+            <!-- PIX -->
+            <article class="flex flex-col items-center text-center" aria-labelledby="pix-heading">
+              <svg class="mb-4 h-20 w-20 text-[color:var(--blue-700)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="18" y="8" width="28" height="48" rx="6" />
+                <path d="M26 14h12M26 50h12" />
+              </svg>
+              <h3 id="pix-heading" class="mb-2 text-base font-extrabold text-[color:var(--blue-700)]">Você pode nos abençoar via PIX</h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Segunda Igreja Batista do Tabuleiro<br>
+                Chave: 05.672.078/0001-76
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-gradient border-t border-slate-200 px-6 py-10">
+    <div class="mx-auto max-w-7xl">
+      <h2 class="sr-only" id="footer-heading">Informações da Segunda Igreja Batista do Tabuleiro</h2>
+      <div class="mb-8 grid grid-cols-1 items-center gap-8 md:grid-cols-4">
+        <div class="flex flex-col items-center text-center">
+          <div class="brand-emblem mb-4 flex h-20 w-20 items-center justify-center rounded-full">
+            <img src="../assets/logos/igreja/logo_branca.png" alt="Logo da SIBT" class="h-14 w-14 object-contain">
+          </div>
+
+          <nav aria-label="Redes sociais" class="mt-2 flex gap-3">
+            <a href="https://www.facebook.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="social-link flex h-10 w-10 items-center justify-center rounded-full transition-colors" aria-label="Facebook da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="social-link flex h-10 w-10 items-center justify-center rounded-full transition-colors" aria-label="Instagram da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://open.spotify.com/show/7tBKjuyOTjmvvcgq2ak2AD?si=9bc1beb2cc0043d8" target="_blank" rel="noopener noreferrer" class="social-link flex h-10 w-10 items-center justify-center rounded-full transition-colors" aria-label="Spotify da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com/sibtabuleiro" target="_blank" rel="noopener noreferrer" class="social-link flex h-10 w-10 items-center justify-center rounded-full transition-colors" aria-label="YouTube da SIBT">
+              <svg class="h-5 w-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <div class="text-center md:text-left">
+          <h3 class="mb-3 font-bold text-primary">Localização</h3>
+          <address class="text-sm leading-relaxed not-italic text-muted">
+            R. escritora Maria Luisa de Sá, quadra G, lote 12 – Loteamento Durville, bairro Clima Bom.<br>
+            Maceió-AL
+          </address>
+        </div>
+
+        <div class="text-center md:text-right">
+          <h3 class="mb-3 font-bold text-primary">Quartas</h3>
+          <p class="text-lg font-semibold text-[color:var(--blue-700)]">19:30h</p>
+        </div>
+
+        <div class="text-center md:text-right">
+          <h3 class="mb-3 font-bold text-primary">Domingos</h3>
+          <p class="text-lg font-semibold text-[color:var(--blue-700)]">09:00h | 18:00h</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="../assets/js/oferte.js"></script>
+</body>
+</html>
