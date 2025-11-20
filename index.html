@@ -72,6 +72,17 @@
     .social-link:hover {
       background-color: var(--blue-500);
     }
+    .mobile-nav-gradient {
+      background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+    }
+    /* Botão herói: corrigir hover para substituir gradiente por cor sólida */
+    .hero-button {
+      background: #027baa; /* Base agora cor Missão */
+      transition: background .3s ease, transform .25s ease;
+    }
+    .hero-button:hover {
+      background: linear-gradient(135deg, #0b3556, #16527f); /* Gradiente vira hover */
+    }
     .text-primary { color: var(--blue-900); }
     .text-muted { color: var(--color-text-muted); }
 
@@ -92,11 +103,10 @@
 
   <header class="absolute inset-x-0 top-0 z-30" role="banner">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6" data-animate>
-      <a href="/" class="flex items-center" aria-label="Página inicial da Segunda Igreja Batista do Tabuleiro">
-        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-blue-500" aria-hidden="true">
-          <img src="assets/logos/igreja/logo_branca.png" alt="Logo da Segunda Igreja Batista do Tabuleiro" class="h-12 w-12 object-contain">
-        </span>
-      </a>
+        <div class="brand-emblem mb-4 flex h-20 w-20 items-center justify-center rounded-full">
+            <a href="/" class="flex items-center" aria-label="Página inicial da Segunda Igreja Batista do Tabuleiro"><img src="assets/logos/igreja/logo_branca.png" alt="Logo da SIBT" class="h-14 w-14 object-contain"></a>
+          </div>
+      
 
       <nav class="hidden md:flex" aria-label="Navegação principal" data-animate>
         <ul class="flex items-center gap-8 text-white lg:gap-12">
@@ -138,7 +148,7 @@
       </div>
     </div>
 
-    <nav id="mobile-menu" class="hidden border-t border-white/20 bg-black/70 backdrop-blur-md md:hidden" aria-label="Navegação principal (mobile)">
+    <nav id="mobile-menu" class="hidden border-t border-white/20 mobile-nav-gradient backdrop-blur-md md:hidden" aria-label="Navegação principal (mobile)">
       <div class="mx-auto max-w-7xl px-6 py-4">
         <ul class="flex flex-col gap-2 text-center">
           <li>
@@ -171,7 +181,7 @@
         </h1>
 
         <div class="mt-8 flex flex-col items-center gap-4" data-animate>
-          <a href="/pages/atividades.html" class="inline-block rounded bg-blue-500 px-6 py-3 font-extrabold text-white shadow-md hover:bg-blue-600 focus:outline-none focus:ring-4 focus:ring-lime-300">
+          <a href="/pages/atividades.html" class="inline-block rounded hero-button px-6 py-3 font-extrabold text-white shadow-md focus:outline-none focus:ring-4 focus:ring-lime-300">
             JUNTE-SE A NÓS
           </a>
 
