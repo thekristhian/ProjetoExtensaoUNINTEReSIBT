@@ -1,71 +1,77 @@
-// Contribua page scripts: mobile menu functionality
+/**
+ * Contribua page scripts: mobile menu functionality
+ */
 (function () {
-  'use strict';
-
-  const onReady = (callback) => {
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', callback, { once: true });
-    } else {
-      callback();
-    }
-  };
+  "use strict";
 
   const initMobileMenu = () => {
-    const toggleBtn = document.querySelector('[data-menu-toggle]');
-    const menuPanel = document.getElementById('mobile-menu');
+    const toggleButton = document.querySelector("[data-menu-toggle]");
+    const menuPanel = document.getElementById("mobile-menu");
 
-    if (!toggleBtn || !menuPanel) return;
+    if (!toggleButton || !menuPanel) return;
 
-    const desktopQuery = window.matchMedia('(min-width: 768px)');
-    const focusableLinks = Array.from(menuPanel.querySelectorAll('a'));
+    const menuLinks = Array.from(menuPanel.querySelectorAll("a"));
+    const desktopMediaQuery = window.matchMedia("(min-width: 768px)");
 
-    const handleKeydown = (event) => {
-      if (event.key === 'Escape') {
+    const handleEscapeKey = (event) => {
+      if (event.key === "Escape") {
         closeMenu(true);
       }
     };
 
-    const isOpen = () => toggleBtn.getAttribute('aria-expanded') === 'true';
+    const isMenuOpen = () => {
+      return toggleButton.getAttribute("aria-expanded") === "true";
+    };
 
     const setMenuState = (shouldOpen) => {
-      menuPanel.classList.toggle('hidden', !shouldOpen);
-      toggleBtn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+      menuPanel.classList.toggle("hidden", !shouldOpen);
+      toggleButton.setAttribute("aria-expanded", String(shouldOpen));
 
       if (shouldOpen) {
-        document.addEventListener('keydown', handleKeydown);
+        document.addEventListener("keydown", handleEscapeKey);
       } else {
-        document.removeEventListener('keydown', handleKeydown);
+        document.removeEventListener("keydown", handleEscapeKey);
       }
     };
 
     const closeMenu = (shouldFocusToggle = false) => {
-      const wasOpen = isOpen();
+      const wasOpen = isMenuOpen();
       setMenuState(false);
 
       if (shouldFocusToggle && wasOpen) {
-        toggleBtn.focus();
+        toggleButton.focus();
       }
     };
 
     const toggleMenu = () => {
-      setMenuState(!isOpen());
+      setMenuState(!isMenuOpen());
     };
 
-    toggleBtn.addEventListener('click', toggleMenu);
-    focusableLinks.forEach((link) => link.addEventListener('click', () => closeMenu()));
-
-    const handleDesktopChange = (event) => {
+    const handleDesktopResize = (event) => {
       if (event.matches) {
         closeMenu();
       }
     };
 
-    if (typeof desktopQuery.addEventListener === 'function') {
-      desktopQuery.addEventListener('change', handleDesktopChange);
+    toggleButton.addEventListener("click", toggleMenu);
+    menuLinks.forEach((link) => {
+      link.addEventListener("click", () => closeMenu());
+    });
+
+    if (desktopMediaQuery.addEventListener) {
+      desktopMediaQuery.addEventListener("change", handleDesktopResize);
     } else {
-      desktopQuery.addListener(handleDesktopChange);
+      desktopMediaQuery.addListener(handleDesktopResize);
     }
   };
 
-  onReady(initMobileMenu);
+  const initialize = () => {
+    initMobileMenu();
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialize, { once: true });
+  } else {
+    initialize();
+  }
 })();

@@ -20,28 +20,21 @@
 
     <style>
       :root {
-        --font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-          sans-serif;
-        --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
           sans-serif;
         --white: #ffffff;
         --blue-50: #eff6ff;
         --blue-900: #0b3556;
-        --blue-800: #114068;
         --blue-700: #16527f;
         --blue-500: #1d70c7;
-        --muted: #475569;
         --color-text: #0f172a;
         --color-text-muted: #475569;
-        --color-border: rgba(15, 23, 42, 0.12);
-        --color-surface: rgba(255, 255, 255, 0.92);
-        --color-accent: #38bdf8;
       }
 
       body {
-        font-family: var(--font-body);
+        font-family: var(--font-inter);
         color: var(--color-text);
-        background: linear-gradient(180deg, #f8fafc 0%, #ffffff 65%);
+        background: linear-gradient(180deg, #f8fafc 0%, #fff 65%);
         min-height: 100vh;
       }
 
@@ -51,7 +44,7 @@
       h4,
       h5,
       h6 {
-        font-family: var(--font-heading);
+        font-family: var(--font-inter);
       }
 
       img {
@@ -149,6 +142,7 @@
   </head>
 
   <body class="antialiased">
+    <!-- Opção para pessoas usando algum meio de acessibilidade -->
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 rounded bg-white px-3 py-2 text-black focus:outline-none focus:ring-2 focus:ring-blue-600"
@@ -156,6 +150,7 @@
       Pular para o conteúdo principal
     </a>
 
+    <!-- Menu de navegação principal e menu de navegação mobile -->
     <header
       class="site-header border-b border-white/20 shadow-sm backdrop-blur-md"
     >
@@ -394,6 +389,7 @@
     </header>
 
     <main>
+      <!-- Seção principal com título e chamada para ação -->
       <section
         class="hero-section flex flex-col items-start justify-start pt-20 pb-20"
       >
@@ -409,6 +405,7 @@
             Nossas Atividades
           </h1>
 
+          <!-- Seção de atividades com cards para cada atividade singular -->
           <div
             class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 max-w-6xl mx-auto"
             data-animate
@@ -638,6 +635,7 @@
       </section>
     </main>
 
+    <!-- Seção de rodapé com endereço, cultos e redes sociais -->
     <footer class="footer-gradient border-t border-slate-200 px-6 py-10">
       <div class="mx-auto max-w-7xl">
         <h2 class="sr-only" id="footer-heading">
@@ -753,42 +751,6 @@
       </div>
     </footer>
 
-    <script>
-      // Mobile menu toggle functionality
-      document.addEventListener("DOMContentLoaded", function () {
-        const menuToggle = document.querySelector("[data-menu-toggle]");
-        const mobileMenu = document.getElementById("mobile-menu");
-
-        if (menuToggle && mobileMenu) {
-          menuToggle.addEventListener("click", function () {
-            const isExpanded = this.getAttribute("aria-expanded") === "true";
-
-            // Toggle aria-expanded
-            this.setAttribute("aria-expanded", !isExpanded);
-
-            // Toggle menu visibility
-            mobileMenu.classList.toggle("hidden");
-          });
-        }
-
-        // Intersection Observer for scroll animations
-        const observerOptions = {
-          root: null,
-          rootMargin: "0px 0px -100px 0px",
-          threshold: 0.1,
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-            }
-          });
-        }, observerOptions);
-
-        const animatedElements = document.querySelectorAll("[data-animate]");
-        animatedElements.forEach((el) => observer.observe(el));
-      });
-    </script>
+    <script defer src="../assets/js/atividades.js"></script>
   </body>
 </html>

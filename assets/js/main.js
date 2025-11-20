@@ -1,109 +1,131 @@
+/**
+ * Main page scripts: animations, smooth scroll, and mobile menu
+ */
 (() => {
-  'use strict';
+  "use strict";
 
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
 
   const revealAnimatedElements = () => {
-    const animatedElements = document.querySelectorAll('[data-animate]');
+    const animatedElements = document.querySelectorAll("[data-animate]");
+
     if (!animatedElements.length) return;
 
     if (prefersReducedMotion.matches) {
-      animatedElements.forEach((element) => element.classList.add('is-visible'));
+      animatedElements.forEach((element) => {
+        element.classList.add("is-visible");
+      });
       return;
     }
 
     animatedElements.forEach((element, index) => {
       const delay = index * 120 + 80;
-      window.setTimeout(() => element.classList.add('is-visible'), delay);
+      setTimeout(() => {
+        element.classList.add("is-visible");
+      }, delay);
     });
   };
 
   const enableSmoothScroll = () => {
     if (prefersReducedMotion.matches) return;
 
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      anchor.addEventListener('click', (event) => {
-        const targetId = anchor.hash;
-        if (!targetId || targetId === '#') return;
+    const internalLinks = document.querySelectorAll('a[href^="#"]');
 
-        const target = document.querySelector(targetId);
-        if (!target) return;
+    internalLinks.forEach((anchor) => {
+      anchor.addEventListener("click", (event) => {
+        const targetId = anchor.hash;
+
+        if (!targetId || targetId === "#") return;
+
+        const targetElement = document.querySelector(targetId);
+
+        if (!targetElement) return;
 
         event.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth' });
+        targetElement.scrollIntoView({ behavior: "smooth" });
       });
     });
   };
 
   const initMobileMenu = () => {
-    const toggleBtn = document.querySelector('[data-menu-toggle]');
-    const panel = document.getElementById('mobile-menu');
-    if (!toggleBtn || !panel) return;
+    const toggleButton = document.querySelector("[data-menu-toggle]");
+    const menuPanel = document.getElementById("mobile-menu");
 
-    const menuLinks = panel.querySelectorAll('a');
-    const desktopQuery = window.matchMedia('(min-width: 768px)');
-    panel.setAttribute('aria-hidden', 'true');
+    if (!toggleButton || !menuPanel) return;
 
-    const isExpanded = () => toggleBtn.getAttribute('aria-expanded') === 'true';
+    const menuLinks = menuPanel.querySelectorAll("a");
+    const desktopMediaQuery = window.matchMedia("(min-width: 768px)");
 
-    const setMenuVisibility = (isOpen) => {
-      panel.classList.toggle('hidden', !isOpen);
-      panel.setAttribute('aria-hidden', String(!isOpen));
-      toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    menuPanel.setAttribute("aria-hidden", "true");
+
+    const isMenuOpen = () => {
+      return toggleButton.getAttribute("aria-expanded") === "true";
     };
 
-    const handleEscape = (event) => {
-      if (event.key === 'Escape') {
+    const setMenuVisibility = (shouldOpen) => {
+      menuPanel.classList.toggle("hidden", !shouldOpen);
+      menuPanel.setAttribute("aria-hidden", String(!shouldOpen));
+      toggleButton.setAttribute("aria-expanded", String(shouldOpen));
+    };
+
+    const handleEscapeKey = (event) => {
+      if (event.key === "Escape") {
         closeMenu();
-        toggleBtn.focus();
+        toggleButton.focus();
       }
     };
 
     const openMenu = () => {
-      if (isExpanded()) return;
+      if (isMenuOpen()) return;
+
       setMenuVisibility(true);
-      document.addEventListener('keydown', handleEscape);
+      document.addEventListener("keydown", handleEscapeKey);
     };
 
     const closeMenu = () => {
-      if (!isExpanded()) return;
+      if (!isMenuOpen()) return;
+
       setMenuVisibility(false);
-      document.removeEventListener('keydown', handleEscape);
+      document.removeEventListener("keydown", handleEscapeKey);
     };
 
     const toggleMenu = () => {
-      if (isExpanded()) {
+      if (isMenuOpen()) {
         closeMenu();
-        return;
+      } else {
+        openMenu();
       }
-      openMenu();
     };
 
-    const handleDesktopChange = (event) => {
+    const handleDesktopResize = (event) => {
       if (event.matches) {
         closeMenu();
       }
     };
 
-    toggleBtn.addEventListener('click', toggleMenu);
-    menuLinks.forEach((link) => link.addEventListener('click', closeMenu));
+    toggleButton.addEventListener("click", toggleMenu);
+    menuLinks.forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
 
-    if (typeof desktopQuery.addEventListener === 'function') {
-      desktopQuery.addEventListener('change', handleDesktopChange);
-    } else if (typeof desktopQuery.addListener === 'function') {
-      desktopQuery.addListener(handleDesktopChange);
+    if (desktopMediaQuery.addEventListener) {
+      desktopMediaQuery.addEventListener("change", handleDesktopResize);
+    } else {
+      desktopMediaQuery.addListener(handleDesktopResize);
     }
   };
 
-  const onReady = () => {
+  const initialize = () => {
     revealAnimatedElements();
     enableSmoothScroll();
     initMobileMenu();
   };
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', onReady, { once: true });
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialize, { once: true });
   } else {
-    onReady();
+    initialize();
   }
 })();
